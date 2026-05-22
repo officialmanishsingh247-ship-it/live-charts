@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Live Trading Charts</title>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="/styles.css" />
+<script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Live Charts</h1>
+    <div class="controls">
+      <label>Number of charts</label>
+      <div class="count-picker" id="countPicker">
+        <button data-n="1">1</button>
+        <button data-n="2">2</button>
+        <button data-n="4">4</button>
+        <button data-n="6">6</button>
+        <button data-n="8">8</button>
+      </div>
+    </div>
+  </header>
+  <main id="grid" class="grid"></main>
+
+  <template id="paneTpl">
+    <section class="pane">
+      <div class="pane-head">
+        <select class="src"></select>
+        <input class="sym" placeholder="Symbol" />
+        <select class="tf"></select>
+        <div class="ticker">
+          <span class="t-sym">—</span>
+          <span class="t-price">—</span>
+          <span class="t-chg">—</span>
+        </div>
+      </div>
+      <div class="chart"></div>
+    </section>
+  </template>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
